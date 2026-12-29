@@ -1,6 +1,6 @@
 # GL.iNet WAN Split
 
-`wan-split` is a tiny OpenWrt/GL.iNet policy-routing controller for one extremely specific multi-WAN problem:
+**`wan-split` spreads the devices on a GL.iNet or OpenWrt router across several internet connections, so one WAN doesn't carry all the traffic.** It is a tiny policy-routing controller for one extremely specific multi-WAN problem:
 
 You have a bunch of LAN clients uploading to the same application, CDN, API, storage endpoint, or VPN-like destination, and the router's built-in load balancing keeps shoving most of that traffic onto one WAN.
 
